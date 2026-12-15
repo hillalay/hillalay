@@ -1,5 +1,5 @@
 
-# Hi, I'm Hilal Ay 👋
+# Hi, I'm Hilal Ay 
 
 ### Computer Engineering Student | AI/ML | Backend & Software Engineering | Distributed & Edge Systems
 
